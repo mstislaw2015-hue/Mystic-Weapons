@@ -1,0 +1,13 @@
+{
+  "item.mysticweapons.mystic_mace": "Mystic Mace",
+  "item.mysticweapons.mystic_sword": "Mystic Sword",
+  "item.mysticweapons.mace_key": "Mace Key",
+  "item.mysticweapons.sword_key": "Sword Key",
+  "block.mysticweapons.mace_stand": "Mace Stand",
+  "block.mysticweapons.sword_stand": "Sword Stand",
+  "item.mysticweapons.mystic_mace.desc": "A weapon of the ancient complex.",
+  "item.mysticweapons.mystic_sword.desc": "A blade sealed away by the keepers.",
+  "item.mysticweapons.mace_key.desc": "Opens only the Mace Stand.",
+  "item.mysticweapons.sword_key.desc": "Opens only the Sword Stand.",
+  "itemGroup.mysticweapons": "Mystic Weapons"
+}

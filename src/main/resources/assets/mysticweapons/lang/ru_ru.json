@@ -1,0 +1,13 @@
+{
+  "item.mysticweapons.mystic_mace": "Мистическая булава",
+  "item.mysticweapons.mystic_sword": "Мистический меч",
+  "item.mysticweapons.mace_key": "Ключ Булавы",
+  "item.mysticweapons.sword_key": "Ключ Меча",
+  "block.mysticweapons.mace_stand": "Стенд Булавы",
+  "block.mysticweapons.sword_stand": "Стенд Меча",
+  "item.mysticweapons.mystic_mace.desc": "Оружие древнего комплекса.",
+  "item.mysticweapons.mystic_sword.desc": "Клинок, запечатанный хранителями.",
+  "item.mysticweapons.mace_key.desc": "Открывает только стенд Булавы.",
+  "item.mysticweapons.sword_key.desc": "Открывает только стенд Меча.",
+  "itemGroup.mysticweapons": "Mystic Weapons"
+}
